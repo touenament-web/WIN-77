@@ -1,0 +1,21 @@
+
+{
+  "short_name": "Win 77",
+  "name": "Win 77 Gaming Platform",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/win77/192/192",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://picsum.photos/seed/win77/512/512",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a"
+}
